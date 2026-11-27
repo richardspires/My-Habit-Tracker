@@ -1,0 +1,523 @@
+/*--frame and button--*/
+.framed-card{
+    border: 45px solid transparent #124136;
+    border-image-slice: 55px;
+    border-image-width: 45px;
+    border-image-repeat: round;
+    background: #124136;
+    color: #ea1fb7;
+    padding: 20px;
+    min-width: 0;
+}
+
+.framed-card h2{
+    font-family: 'Gothic A1', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.gothic-button{
+    font-family: 'Gothic A1', sans-serif;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    margin-left: 10px;
+    background-color: #ea1fb7;
+    color: #d5efe6;
+    border: 2px solid #d5efe6;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s ease;
+    text-transform: uppercase;
+    outline-offset: 5px;
+    letter-spacing: 2px;
+}
+
+.framed-card button:disabled {
+    background-color: #555;
+    color: #ccc;
+}
+
+.gothic-button::before,
+.gothic-button::after {
+    content: '';
+    position: static;
+    margin: 0 0.5rem;
+    font-size: 0.8rem;
+    border: 2px solid #fefcf5;
+}
+
+.gothic-button:hover:not(:disabled) {
+    background-color: #fefcf5;
+    color: #1f7a63;
+}
+
+.gothic-button:disabled {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.app-container {
+    min-height: 100vh;
+    background-color: #041915;
+    padding: 30px 7px;
+    max-width: 1500px;
+    margin: auto;
+}
+
+.header{
+    text-align: center;
+    padding: 15px 0 40px;
+    border-bottom: 1px solid #124136;
+    color: #fefcf5;
+    gap: 10px;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 55px;
+    letter-spacing: 1.5px;
+    color: #ea1fb7;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.logo span{
+    text-align: center;
+    max-width: 700px;
+    margin: 55px auto 40px;
+    font-size: 44px;
+    color: #fefcf5;
+}
+
+.eyebrow {
+    color: #fefcf5;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+.welcome-section h2 {
+    font-size: 26px;
+    margin: 15px 0;
+    color: #ea1fb7;
+    text-align: center;
+}
+
+.welcome-section p {
+    color: #fefcf5;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.stat-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.stat-card strong {
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: #fefcf5;
+}
+
+.stat-card > span:last-child{
+    font: 14px;
+    letter-spacing: 2px;
+    color: #fefcf5;
+}
+
+.stat-icon {
+    font-size: 24px;
+    color: #fefcf5;
+}
+
+.section-heading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 25px;
+}
+
+.section-heading h2{
+    color: #ea1fb7;
+    font-size: 25px;
+}
+
+.section-heading span{
+    font-size: 15px;
+    initial-letter: 2px;
+    color: #1f7a63;
+}
+
+
+.habit-list{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #ea1fb7;
+}
+
+.habit-card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.habit-identity {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.habit-identity h3 {
+    margin: 0 0 5px;
+    font-size: 25px;
+}
+
+.habit-identity p{
+    margin: 0;
+    font-size: 25px;
+    color: #ea1fb7;
+    display: flex;
+    align-items: center;
+}
+
+.habit-icon{
+    font-size: 25px;
+}
+
+.habit-footer{
+    padding: 10px 0;
+}
+
+.habit-form-card{
+    color: #ea1fb7;
+    margin-top: 25px;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+#habit-name {
+    padding-right: 5px;
+    margin-right: 5px;
+}
+
+#habit-category {
+    padding-right: 5px;
+    margin-right: 5px;
+}
+
+#habit-icon{
+    padding-right: 5px;
+    margin-right: 5px;
+}
+
+#habit-goal{
+    padding-right: 5px;
+    margin-right: 5px;
+}
+
+.habit-name-goal {
+    width: 50%;
+}
+
+.goal-progress {
+    margin: 20px 0;
+    width: 100%;
+}
+
+.glabel {
+    display: flex;
+    justify-content: space-between;
+    font-size: 17px;
+    color:#fefcf5;
+    margin-bottom: 10px;
+}
+
+.gbar {
+    height: 10px;
+    width: 100%;
+    background-color: #124136;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.goal-fill {
+    height: 100%;
+    background-color: #ea1fb7;
+    border-radius: 12px;
+    transition: width 0.3s ease;
+}
+
+.goal-done {
+    text-align: center;
+    color: #ea1fb7;
+    margin-top: 8px;
+}
+
+.habit-category {
+    float: right;
+    width: 50%;
+    padding: 0%;
+}
+
+.habit-category h3{
+    float: right;
+    margin: 0 20px 32px 0;
+    padding: 0%;
+    border: 0;
+    font-size: 25px;
+}
+
+.streak-display{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    white-space: nowarp;
+}
+
+.streak-display strong{
+    color:whitesmoke;
+    font-size: 19px;
+}
+
+.streak-display span{
+    color: #fefcf5;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.streak-details {
+    color: #fefcf5;
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+.weekly-tracker {
+     padding-left: 2px;
+    margin: 20px 0;
+}
+
+.day-box {
+    padding-left: 2px;
+    color: #fefcf5;
+}
+
+.week-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #fefcf5;
+    margin-bottom: 12px;
+     padding-left: 2px;
+}
+
+.week-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 27px);
+    gap: 2px
+}
+
+.week-day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.day-label {
+    font-size: 18px;
+    color:#d5efe6;
+}
+
+.day-box {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #fefcf5;
+    margin-right: 5px;
+}
+
+.day-box.today {
+    outline: 1px solid #d5efe6;
+    outline-offset: 2px;
+}
+
+
+.progess-tracker {
+    height: 6px;
+    background: #124136;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #1f7a63;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.progress-text{
+    font-size: 19px;
+    color: #fefcf5;
+    text-align: right;
+    margin-top: 7px;
+}
+
+.completed-message {
+    text-align: center;
+}
+
+.card-box{
+    padding-top: 15px;
+}
+
+#note {
+    background-color: #d5efe6;
+    color: #ea1fb7;
+    padding: 10px;
+}
+
+.note-box {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    cursor: pointer;
+    box-shadow: #555;
+    padding-bottom: 20px;
+}
+
+.note-error{
+    color: darkred;
+}
+
+.note-list{
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.inside-note{
+    display: block;
+    letter-spacing: 1.5px;
+}
+
+.inside-note p {
+    color: #fefcf5;
+}
+
+.note-item {
+   border-top: 1px solid #1f7a63;
+   padding: 10px;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.note-item .gothic-button{
+    flex-shrink: 0;
+    margin-left: 0;
+}
+
+.massage-box{
+    margin-top: 10px;
+}
+
+.footer {
+    text-align: center;
+    border: 1px solid #124136;
+    padding: 28px 10px;
+    color: #1f7a63;
+}
+
+.footer p {
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.footer span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 850px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .habit-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .app-container{
+        padding: 20px 12px;
+    }
+
+    .logo h1 {
+        font-size: 32px;
+    }
+
+    .logo span {
+        font-size: 22px;
+        margin: 20px auto;
+    }
+
+    .header{
+        padding-bottom: 25px;
+    }
+
+
+    .welcome-section {
+        margin-top: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+    .habit-card{
+        padding: 10px;
+    }
+
+    .habit_heading{
+        align-items: flex-start;
+    }
+
+    .footer{
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .weekly-grid {
+        grid-template-columns: repeat(7, 27px);
+        gap: 4px;
+    }
+}
