@@ -74,19 +74,19 @@ Netlify
 
 AI Help and Tests
 
-Screen Shots Of AI Used
+##Screen Shots Of AI Used
 
 1.Weekly Tracker
-![Weekly Tracker prompt](my-habbit-tracker/Ai- screenshots/weekly tracker ai prompt.jpeg)
+![Weekly Tracker prompt](my-habbit-tracker/ai-screenshots/01-weekly-tracker.jpeg)
 
 2.Status bar Error
-![Status bar Error prompt](my-habbit-tracker/Ai- screenshots/stats bar error.jpeg)
+![Status bar Error prompt](my-habbit-tracker/ai-screenshots/02-stats-bar-error.jpeg)
 
 3.Undefined Errors
-![Undefined Errors prompt](my-habbit-tracker/Ai- screenshots/undefinded error.jpeg)
+![Undefined Errors prompt](my-habbit-tracker/ai-screenshots/03-undefined-error.jpeg)
 
 4.Finding Any Additional Errors in App.jsx
-![Finding Any Additional Errors in App.jsx prompt](my-habbit-tracker/Ai- screenshots/finding errors for app.jsx.jpeg)
+![Finding Any Additional Errors in App.jsx prompt](my-habbit-tracker/ai-screenshots/05-add-habit-fixes.jpeg)
 
 5.Fixed All Errors that AI Suggest For My Add Habit Button      
 ![Fixed All Errors that AI Suggest For My Add Habit Button prompt](my-habbit-tracker/Ai- screenshots/fixed now habit button needed fixed.jpeg)
