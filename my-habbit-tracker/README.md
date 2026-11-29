@@ -26,7 +26,7 @@ https://my-habit-tracker-sepia-two.vercel.app
   - Node.js 18 or newer
   - npm (come with Node.js)
 
-##Install and Run:
+## Install and Run in Terminal:
  1. Clone the Repository
  git clone https://github.com/richardspires/My-Habit-Tracker.git
  cd My-Habit-Tracker/my-habbit-tracker
