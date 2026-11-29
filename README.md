@@ -6,7 +6,7 @@ https://my-habit-tracker-sepia-two.vercel.app
 
 ## How it works
 - App holds the list of habits in state of habits and passed data and handler functions down to child components as props
-- each habit stores a list of completed dates instead of a single streak number. The current and longest streak are calaculated from those dates
+- each habit stores a list of completed dates instead of a single streak number. The curent and longest streak are calaculated from those dates
 - useEffect is use to save habits to localstorage when change
 
 ## Features List
@@ -15,7 +15,7 @@ https://my-habit-tracker-sepia-two.vercel.app
 - Streaks: each habit shows current and longest streak
 - weekly tracker: a monday to sunday tracker to see what days are done, with progress bar
 - Stats panel: total habits you have, total of completions, best streak and habits done today
-- Delete habits: to git rid of unwanted habits
+- Delete habits: to get rid of unwanted habits
 - Notes: Small dated notes for the day
 - Goal progress bar: shows how close you are to your goal
 
@@ -34,19 +34,23 @@ https://my-habit-tracker-sepia-two.vercel.app
  need to install:
 
  - Node.js (18 or newer) go to (https://nodejs.org). what run the project.
- - Git got to (http//:git-scm.com). It downloads the project
+ - Git go to (https://git-scm.com). It downloads the project
 
- TO check if installed, open a terminal up and run these.
+ To check if installed, open a terminal up and run these.
 
  node --version
+
  git --version
 
  ### step 1. Download the project
- Clone the Repository
+
+
+## Install and Run in Terminal:
+ 1. Clone the Repository
 
  git clone https://github.com/richardspires/My-Habit-Tracker.git
 
- this copies the project into a new floder called ~My-Habit-Tracker.git`
+ this copies the project into a new floder called My-Habit-Tracker.git`
 
  ### Step 2. Go into the project folder
 
@@ -64,7 +68,7 @@ This downloads the libraries the app needs.
 
 npm run dev
 
-When ready the teminal should say Local: http://localhost:5173/
+When ready the terminal should say Local: http://localhost:5173/
 
 ### step 5. Open the app
 
@@ -78,21 +82,20 @@ THe Habit Sanctuary should pop up in your browser
 - git or node is not recognized: install it from the links above, then close and reopen the terminal.
 - if page won't load: make sure the terminal is still running npm run dev
 
-   (no environment variables or api keys are needed)
-
 ## Dependencies
- All dependencies are listed in vitest and package.json and installed by npm install
+ All dependencies are listed in package.json and installed by npm install
 
 ## Packages and purpose
- react:	UI components and state
- react-dom:	Renders React in the browser
+ - react:	UI components and state
+ - react-dom:	Render React in the browser
 
 ## Development tools
  - vite
  - @vitejs/plugin-react
  - jsdom
+ - vitest
 
-## Other scripts commands
+## Other script commands
  - npm run build: creats a production build in dist/
  - npm run preview: previews the production build locally
 
@@ -124,13 +127,12 @@ Vercel and Netlify let you host static websites for free (This app is static)
 ## AI Help and Tests
 
 ## Screen Shots Of AI Used
-pictures will show in my-habbit-tracker README.md if the don't show here
 
 1. Weekly Tracker
 ![Weekly Tracker prompt](my-habbit-tracker/ai-screenshots/01-weekly-tracker.jpeg)
 
-2. Status Bar Error
-![Status Bar Error prompt](my-habbit-tracker/ai-screenshots/02-stats-bar-error.jpeg)
+2. Stats Bar Error
+![Stats Bar Error prompt](my-habbit-tracker/ai-screenshots/02-stats-bar-error.jpeg)
 
 3. Undefined Errors
 ![Undefined Errors prompt](my-habbit-tracker/ai-screenshots/03-undefined-error.jpeg)
@@ -141,35 +143,46 @@ pictures will show in my-habbit-tracker README.md if the don't show here
 5. Fixed All Errors that AI Suggest For My Add Habit Button      
 ![Fixed All Errors that AI Suggest For My Add Habit Button prompt](my-habbit-tracker/ai-screenshots/05-add-habit-fixes.jpeg)
 
-6. Improving my note componet
-![Improving my note componet prompt](my-habbit-tracker/ai-screenshots/06-Improve-notes.jpeg)
+6. Improving my note component
+![Improving my note component prompt](my-habbit-tracker/ai-screenshots/06-Improve-notes.jpeg)
 
 ## What I build
 The app idea, structure, the components, styling, logic, and default habits
 
 
-## What AI help with
+## What AI Help With
 Explained errors, pointed out bug, suggested fixes. ( That I applied and test every fixed myself )
 
- - Syntax errors in WeeklyTracker: Ai explain why the function declaration and the aria-label quotes broke the build, suggest export default function and {…} for the dynamic attributes
+ - Syntax errors in WeeklyTracker: AI explained why the function declaration and the aria-label quotes broke the build, suggest export default function and {…} for the dynamic attributes
+     - ex: 
+         - AI found that I wrote getTodayKey without parentheses, so it held the function instead of today's date. Changing it to getTodayKey() fixed it.
 
  - Undefined errors StatsPanel: Traced cannot read properties of undefined ( reading ‘filter’) to mismatched prop, so more spelling errors
-    ex: function StatsPannel({ habits = [], totalCompletions = 0, bestStreak = 0,}) If the parent passes nothing, habits becomes an empty array, so .filter and .length work and the component shows zeros instead of crashing
+    
+   - ex: 
+    - function StatsPannel({ habits = [], totalCompletions = 0, bestStreak = 0,}) If the parent passes nothing, habits becomes an empty array, so .filter and .length work and the component shows zeros instead of crashing
 
  - Scope bug in Habit lists: Ai explain why completesToday was out of scope. My map. had two different arrangements instead of one function.
 
 
  - Debugging App.jsx and My Math: I had few different errors because I forgot a part of a function and spelling errors that created bugs
-    ex:
+    
+   - ex:
     - the milliseconds-per-day constant was off by a factor of 10 (864000000 instead of 86400000), and that calculateCurrentStreak read the wrong end of the sorted array.
-    - AI found that I wrote `getTodayKey` without parentheses, so it held the function instead of today's date. Changing it to `getTodayKey()` fixed it.
 
-- Typos and mismatched props: I had a lot of spelling errors , missing words, mismatched props
-   ex: weekDates to weeksDates, onDeleteHabit to OnDelete on my HabitCard.jsx
+ - Typos and mismatched props: I had a lot of spelling errors , missing words, mismatched props
 
-- Improving my note componet: I had it set up for just alerts then they got thrown out but I want the notes save to the local storage and stay. AI showed me how I can change to local storage.
+   - ex: 
+      - weekDates to weeksDates, onDeleteHabit to OnDelete on my HabitCard.jsx
 
-ex: import { useState, useEffect } from "react"; const NOTES_KEY = "habits-tracker-notes"; function loadNotes() { try { const saved = localStorage.getItem(NOTES_KEY); if (!saved) return []; const parsed = JSON.parse(saved); if (!Array.isArray(parsed)) return []; return parsed.filter((note) => note && typeof note === "object" && typeof note.id === "string" && typeof note.text === "string" );} catch (error) { console.error("Could not load notes:", error); return []; }
+ - Improving my note componet: I had it set up for just alerts then they got thrown out but I want the notes save to the local storage and stay. AI showed me how I can change to local storage.
+
+   - ex:
+   - import { useState, useEffect } from "react";
+     const NOTES_KEY = "habits-tracker-notes";
+     function loadNotes() {  try { const saved = localStorage.getItem(NOTES_KEY);  if (!saved) return [];   const parsed = JSON.parse(saved);
+        if (!Array.isArray(parsed)) return []; return parsed.filter((note) => note && typeof note === "object" && typeof note.id === "string" &&
+        typeof note.text === "string" );} catch (error) { console.error("Could not load notes:", error); return []; }
 
 ## What AI Got Wrong
 - It told me to pass totalCompletions to StatsPannel without telling me to define that variable in App, which caused a ReferenceError
