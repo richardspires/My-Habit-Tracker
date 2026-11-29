@@ -142,8 +142,13 @@ Vercel and Netlify let you host static websites for free (This app is static)
 5. Fixed All Errors that AI Suggest For My Add Habit Button      
 ![Fixed All Errors that AI Suggest For My Add Habit Button prompt](ai-screenshots/05-add-habit-fixes.jpeg)
 
+<<<<<<< HEAD
 6. Improving my note component
 ![Improving my note component prompt](my-habbit-tracker/ai-screenshots/06-Improve-notes.jpeg)
+=======
+6. Improving my note componet
+![Improving my note componet prompt](ai-screenshots/06-Improve-notes.jpeg)
+>>>>>>> 847295281299950486bb0bf53098a78921965917
 
 ## What I build
 The app idea, structure, the components, styling, logic, and default habits

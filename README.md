@@ -42,10 +42,7 @@ https://my-habit-tracker-sepia-two.vercel.app
  git --version
 
  ### step 1. Download the project
-
-
-## Install and Run in Terminal:
- 1. Clone the Repository
+ Clone the Repository
 
  git clone https://github.com/richardspires/My-Habit-Tracker.git
 
@@ -127,22 +124,25 @@ Vercel and Netlify let you host static websites for free (This app is static)
 ## AI Help and Tests
 
 ## Screen Shots Of AI Used
-pictures will show in my-habbit-tracker README.md
+pictures will show in my-habbit-tracker README.md if the don't show here
 
 1. Weekly Tracker
-![Weekly Tracker prompt](ai-screenshots/01-weekly-tracker.jpeg)
+![Weekly Tracker prompt](my-habbit-tracker/ai-screenshots/01-weekly-tracker.jpeg)
 
 2. Status Bar Error
-![Status Bar Error prompt](ai-screenshots/02-stats-bar-error.jpeg)
+![Status Bar Error prompt](my-habbit-tracker/ai-screenshots/02-stats-bar-error.jpeg)
 
 3. Undefined Errors
-![Undefined Errors prompt](ai-screenshots/03-undefined-error.jpeg)
+![Undefined Errors prompt](my-habbit-tracker/ai-screenshots/03-undefined-error.jpeg)
 
 4. Finding Any Additional Errors in App.jsx
-![Finding Any Additional Errors prompt](ai-screenshots/04-finding-app-errors.jpeg)
+![Finding Any Additional Errors prompt](my-habbit-tracker/ai-screenshots/04-finding-app-errors.jpeg)
 
 5. Fixed All Errors that AI Suggest For My Add Habit Button      
-![Fixed All Errors that AI Suggest For My Add Habit Button prompt](ai-screenshots/05-add-habit-fixes.jpeg)
+![Fixed All Errors that AI Suggest For My Add Habit Button prompt](my-habbit-tracker/ai-screenshots/05-add-habit-fixes.jpeg)
+
+6. Improving my note componet
+![Improving my note componet prompt](my-habbit-tracker/ai-screenshots/06-Improve-notes.jpeg)
 
 ## What I build
 The app idea, structure, the components, styling, logic, and default habits
@@ -164,10 +164,12 @@ Explained errors, pointed out bug, suggested fixes. ( That I applied and test ev
     - the milliseconds-per-day constant was off by a factor of 10 (864000000 instead of 86400000), and that calculateCurrentStreak read the wrong end of the sorted array.
     - AI found that I wrote `getTodayKey` without parentheses, so it held the function instead of today's date. Changing it to `getTodayKey()` fixed it.
 
-
- - Typos and mismatched props: I had a lot of spelling errors , missing words, mismatched props
+- Typos and mismatched props: I had a lot of spelling errors , missing words, mismatched props
    ex: weekDates to weeksDates, onDeleteHabit to OnDelete on my HabitCard.jsx
 
+- Improving my note componet: I had it set up for just alerts then they got thrown out but I want the notes save to the local storage and stay. AI showed me how I can change to local storage.
+
+ex: import { useState, useEffect } from "react"; const NOTES_KEY = "habits-tracker-notes"; function loadNotes() { try { const saved = localStorage.getItem(NOTES_KEY); if (!saved) return []; const parsed = JSON.parse(saved); if (!Array.isArray(parsed)) return []; return parsed.filter((note) => note && typeof note === "object" && typeof note.id === "string" && typeof note.text === "string" );} catch (error) { console.error("Could not load notes:", error); return []; }
 
 ## What AI Got Wrong
 - It told me to pass totalCompletions to StatsPannel without telling me to define that variable in App, which caused a ReferenceError
