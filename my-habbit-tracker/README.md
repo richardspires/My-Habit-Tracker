@@ -141,6 +141,9 @@ Vercel and Netlify let you host static websites for free (This app is static)
 5. Fixed All Errors that AI Suggest For My Add Habit Button      
 ![Fixed All Errors that AI Suggest For My Add Habit Button prompt](ai-screenshots/05-add-habit-fixes.jpeg)
 
+6. Improving my note componet
+![Improving my note componet prompt](my-habbit-tracker/ai-screenshots/06-Improve-notes.jpeg)
+
 ## What I build
 The app idea, structure, the components, styling, logic, and default habits
 
@@ -151,20 +154,29 @@ Explained errors, pointed out bug, suggested fixes. ( That I applied and test ev
  - Syntax errors in WeeklyTracker: Ai explain why the function declaration and the aria-label quotes broke the build, suggest export default function and {…} for the dynamic attributes
 
  - Undefined errors StatsPanel: Traced cannot read properties of undefined ( reading ‘filter’) to mismatched prop, so more spelling errors
+    
     ex: function StatsPannel({ habits = [], totalCompletions = 0, bestStreak = 0,}) If the parent passes nothing, habits becomes an empty array, so .filter and .length work and the component shows zeros instead of crashing
 
  - Scope bug in Habit lists: Ai explain why completesToday was out of scope. My map. had two different arrangements instead of one function.
 
 
  - Debugging App.jsx and My Math: I had few different errors because I forgot a part of a function and spelling errors that created bugs
+    
     ex:
     - the milliseconds-per-day constant was off by a factor of 10 (864000000 instead of 86400000), and that calculateCurrentStreak read the wrong end of the sorted array.
-    - AI found that I wrote `getTodayKey` without parentheses, so it held the function instead of today's date. Changing it to `getTodayKey()` fixed it.
-
+    - AI found that I wrote getTodayKey without parentheses, so it held the function instead of today's date. Changing it to getTodayKey() fixed it.
 
  - Typos and mismatched props: I had a lot of spelling errors , missing words, mismatched props
+
    ex: weekDates to weeksDates, onDeleteHabit to OnDelete on my HabitCard.jsx
 
+ - Improving my note componet: I had it set up for just alerts then they got thrown out but I want the notes save to the local storage and stay. AI showed me how I can change to local storage.
+
+   ex: import { useState, useEffect } from "react";
+   const NOTES_KEY = "habits-tracker-notes";
+   function loadNotes() {  try { const saved = localStorage.getItem(NOTES_KEY);  if (!saved) return [];   const parsed = JSON.parse(saved);
+        if (!Array.isArray(parsed)) return []; return parsed.filter((note) => note && typeof note === "object" && typeof note.id === "string" &&
+        typeof note.text === "string" );} catch (error) { console.error("Could not load notes:", error); return []; }
 
 ## What AI Got Wrong
 - It told me to pass totalCompletions to StatsPannel without telling me to define that variable in App, which caused a ReferenceError
