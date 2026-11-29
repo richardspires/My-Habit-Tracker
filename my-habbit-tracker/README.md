@@ -43,6 +43,10 @@ https://my-habit-tracker-sepia-two.vercel.app
 
  ### step 1. Download the project
 
+
+## Install and Run in Terminal:
+ 1. Clone the Repository
+
  git clone https://github.com/richardspires/My-Habit-Tracker.git
 
  this copies the project into a new floder called ~My-Habit-Tracker.git`
