@@ -25,22 +25,62 @@ https://my-habit-tracker-sepia-two.vercel.app
   - visual studio code or any Terminal app
   - Node.js 18 or newer
   - npm (come with Node.js)
+  - Git from [git-scm.com]
+
+## Install and Run in Terminal
+
+### Before you start
+
+ need to install:
+
+ - Node.js (18 or newer) go to (https://nodejs.org). what run the project.
+ - Git got to (http//:git-scm.com). It downloads the project
+
+ TO check if installed, open a terminal up and run these.
+
+ node --version
+ git --version
+
+ ### step 1. Download the project
+
 
 ## Install and Run in Terminal:
- 1. Clone the Repository:
+ 1. Clone the Repository
+
  git clone https://github.com/richardspires/My-Habit-Tracker.git
 
- cd My-Habit-Tracker/my-habbit-tracker
+ this copies the project into a new floder called ~My-Habit-Tracker.git`
 
- 3. Install Dependincies:
+ ### Step 2. Go into the project folder
 
- npm install
+cd My-Habit-Tracker/my-habbit-tracker
 
- 4. Start the development server:
- 
- n pm run dev 
+cd means "change directory". The app is inside the my-habbit-tracker folder, so you must be in it before the next steps, or you'll get a package.json not found error.
 
- Open the address shown in the treminal (usually http://localhost:5173)
+### step 3. Install the dependencies
+
+npm install
+
+This downloads the libraries the app needs.
+
+### Step 4. Start the app
+
+npm run dev
+
+When ready the teminal should say Local: http://localhost:5173/
+
+### step 5. Open the app
+
+copy the that local host to your browser (to stop the app Ctrl + c in terminal)
+
+THe Habit Sanctuary should pop up in your browser
+
+### Troubleshooting
+
+- package.json not found: you're in the wrong folder Repeat Step 2.
+- git or node is not recognized: install it from the links above, then close and reopen the terminal.
+- if page won't load: make sure the terminal is still running npm run dev
+
    (no environment variables or api keys are needed)
 
 ## Dependencies
