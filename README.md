@@ -129,22 +129,22 @@ Vercel and Netlify let you host static websites for free (This app is static)
 ## Screen Shots Of AI Used
 
 1. Weekly Tracker
-![Weekly Tracker prompt](ai-screenshots/01-weekly-tracker.jpeg)
+![Weekly Tracker prompt](my-habbit-tracker/ai-screenshots/01-weekly-tracker.jpeg)
 
 2. Stats Bar Error
-![Stats Bar Error prompt](ai-screenshots/02-stats-bar-error.jpeg)
+![Stats Bar Error prompt](my-habbit-tracker/ai-screenshots/02-stats-bar-error.jpeg)
 
 3. Undefined Errors
-![Undefined Errors prompt](ai-screenshots/03-undefined-error.jpeg)
+![Undefined Errors prompt](my-habbit-tracker/ai-screenshots/03-undefined-error.jpeg)
 
 4. Finding Any Additional Errors in App.jsx
-![Finding Any Additional Errors prompt](ai-screenshots/04-finding-app-errors.jpeg)
+![Finding Any Additional Errors prompt](my-habbit-tracker/ai-screenshots/04-finding-app-errors.jpeg)
 
 5. Fixed All Errors that AI Suggest For My Add Habit Button      
-![Fixed All Errors that AI Suggest For My Add Habit Button prompt](ai-screenshots/05-add-habit-fixes.jpeg)
+![Fixed All Errors that AI Suggest For My Add Habit Button prompt](my-habbit-tracker/ai-screenshots/05-add-habit-fixes.jpeg)
 
 6. Improving my note component
-![Improving my note component prompt](ai-screenshots/06-Improve-notes.jpeg)
+![Improving my note component prompt](my-habbit-tracker/ai-screenshots/06-Improve-notes.jpeg)
 
 ## What I build
 The app idea, structure, the components, styling, logic, and default habits
