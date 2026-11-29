@@ -6,7 +6,7 @@ https://my-habit-tracker-sepia-two.vercel.app
 
 ## How it works
 - App holds the list of habits in state of habits and passed data and handler functions down to child components as props
-- each habit stores a list of completed dates instead of a single streak number. The current and longest streak are calaculated from those dates
+- each habit stores a list of completed dates instead of a single streak number. The curent and longest streak are calaculated from those dates
 - useEffect is use to save habits to localstorage when change
 
 ## Features List
@@ -34,11 +34,12 @@ https://my-habit-tracker-sepia-two.vercel.app
  need to install:
 
  - Node.js (18 or newer) go to (https://nodejs.org). what run the project.
- - Git got to (https://git-scm.com). It downloads the project
+ - Git go to (https://git-scm.com). It downloads the project
 
- TO check if installed, open a terminal up and run these.
+ To check if installed, open a terminal up and run these.
 
  node --version
+
  git --version
 
  ### step 1. Download the project
@@ -86,7 +87,7 @@ THe Habit Sanctuary should pop up in your browser
 
 ## Packages and purpose
  - react:	UI components and state
- - react-dom:	Renders React in the browser
+ - react-dom:	Render React in the browser
 
 ## Development tools
  - vite
@@ -94,7 +95,7 @@ THe Habit Sanctuary should pop up in your browser
  - jsdom
  - vitest
 
-## Other scripts commands
+## Other script commands
  - npm run build: creats a production build in dist/
  - npm run preview: previews the production build locally
 
@@ -142,13 +143,8 @@ Vercel and Netlify let you host static websites for free (This app is static)
 5. Fixed All Errors that AI Suggest For My Add Habit Button      
 ![Fixed All Errors that AI Suggest For My Add Habit Button prompt](ai-screenshots/05-add-habit-fixes.jpeg)
 
-<<<<<<< HEAD
 6. Improving my note component
 ![Improving my note component prompt](my-habbit-tracker/ai-screenshots/06-Improve-notes.jpeg)
-=======
-6. Improving my note componet
-![Improving my note componet prompt](ai-screenshots/06-Improve-notes.jpeg)
->>>>>>> 847295281299950486bb0bf53098a78921965917
 
 ## What I build
 The app idea, structure, the components, styling, logic, and default habits
