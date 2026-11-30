@@ -8,6 +8,7 @@
     color: #ea1fb7;
     padding: 20px;
     min-width: 0;
+    overflow: hidden;
 }
 
 .framed-card h2{
@@ -208,6 +209,14 @@
 
 .habit-footer{
     padding: 10px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.habit-footer .gothic-button {
+    margin-left: 0;
 }
 
 .habit-form-card{
@@ -223,6 +232,8 @@
 }
 
 #habit-category {
+    width: auto;
+    float: none;
     padding-right: 5px;
     margin-right: 5px;
 }
@@ -367,6 +378,7 @@
 
 .progess-tracker {
     height: 6px;
+    width: 100%;
     background: #124136;
     border-radius: 10px;
     overflow: hidden;
@@ -505,28 +517,38 @@
     }
 
     .framed-card {
-        border-width: 18px;
-        border-image-width: 18px;
-        padding: 10px;
+        border-width: 22px;
+        border-image-width: 22px;
+        padding: 8px;
     }
 
     .habit-card{
         padding: 10px;
         overflow: hidden;
+        width: 100%;
     }
 
     .habit-icon {
         font-size: 19px;
     }
 
+    .habit-card > div:first-child,
+    .habit-top {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
     .habit-identity h3,
     .habit-identity p {
         font-size: 17px;
+        margin: 0;
     }
 
     .habit-category h3 {
         float: none;
-        margin: 0 0 12px;
+        margin: 0;
         font-size: 17px;
     }
 
@@ -587,15 +609,15 @@
     }
 
     .gothic-button {
-        font-size: 0.85rem;
+        font-size: 0.8rem;
         letter-spacing: 1px;
         margin-left: 0;
-        padding: 0.5rem 0.7rem;
+        padding: 0.4rem 0.6rem;
     }
 
     .gothic-button::after,
     .gothic-button::after {
-        margin: 0 0.3rem;
+        margin: 0 0.25rem;
     }
 
     .note-item{
