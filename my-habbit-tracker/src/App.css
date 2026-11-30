@@ -568,11 +568,6 @@
         padding-right: 0;
     }
 
-    #habit-name, #habit-category, #habit-icon, #habit-goal {
-        padding-right: 0;
-        margin-right: 0;
-    }
-
     .streak-display {
         align-items: flex-start;
         white-space: normal;
