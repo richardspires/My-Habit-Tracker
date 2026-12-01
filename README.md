@@ -48,7 +48,7 @@ https://my-habit-tracker-sepia-two.vercel.app
 ## Install and Run in Terminal:
  1. Clone the Repository
 
- git clone https://github.com/richardspires/My-Habit-Tracker.git
+ - git clone https://github.com/richardspires/My-Habit-Tracker.git
 
  this copies the project into a new floder called My-Habit-Tracker.git`
 
@@ -60,21 +60,21 @@ cd means "change directory". The app is inside the my-habbit-tracker folder, so 
 
 ### step 3. Install the dependencies
 
-npm install
+- npm install
 
 This downloads the libraries the app needs.
 
 ### Step 4. Start the app
 
-npm run dev
+- npm run dev
 
 When ready the terminal should say Local: http://localhost:5173/
 
 ### step 5. Open the app
 
-copy the that local host to your browser (to stop the app Ctrl + c in terminal)
+- copy the that local host to your browser (to stop the app Ctrl + c in terminal)
 
-THe Habit Sanctuary should pop up in your browser
+The Habit Sanctuary should pop up in your browser
 
 ### Troubleshooting
 
