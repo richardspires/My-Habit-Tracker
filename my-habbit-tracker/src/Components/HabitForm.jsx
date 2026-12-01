@@ -31,7 +31,7 @@ function HabitForm({ onAddHabit }) {
             <h2>Create a New Ritual</h2>
 
             <form onSubmit={handleSubmit}>
-                <label htmlFor="habit-name">Habit Name:</label>
+                <label htmlFor="habit-name">Habit Name: </label>
                 <input
                     id="habit-name"
                     type="text"
@@ -40,7 +40,7 @@ function HabitForm({ onAddHabit }) {
                     onChange={(e) => setName(e.target.value)}
             />
 
-            <label htmlFor="habit-category">Category:</label>
+            <label htmlFor="habit-category">Category: </label>
             <select
                 id="habit-category"
                 value={category}
@@ -48,12 +48,13 @@ function HabitForm({ onAddHabit }) {
             >
                 <option value="Health and Fitness">Health and Fitness</option>
                 <option value="Productivity">Productivity</option>
-                <option value="Hobbies and Work">Hobbies and Work</option>
+                <option value="Hobbies">Hobbies</option>
                 <option value="Self-Care">Self-Care</option>
+                <option value="Work">Work</option>
                 <option value="Other">Other</option>
             </select>
             
-            <label htmlFor="habit-icon">Icon:</label>
+            <label htmlFor="habit-icon">Icon: </label>
             <select id="habit-icon" value={icon} onChange={(e) => setIcon(e.target.value)}>
                 <option value="">Select an icon</option>
                 {ICONS.map(item => (
@@ -63,7 +64,7 @@ function HabitForm({ onAddHabit }) {
                 ))}
             </select>
 
-            <label htmlFor="habit-goal">Goal:</label>
+            <label htmlFor="habit-goal">Goal: </label>
             <input
                 id="habit-goal"
                 type="number"

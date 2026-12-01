@@ -48,7 +48,7 @@ import './App.css'
     {id:5, 
      name: "Code for 45 minutes",
      icon: "🖥️",
-     category: "Hobbies and Work",
+     category: "Work",
      completedDates: [],
      notes: [],
      goal: 31
@@ -56,7 +56,7 @@ import './App.css'
     {id:6, 
      name: "Draw for 20 minutes",
      icon: "✒️",
-     category: "Hobbies and Work",
+     category: "Hobbies",
      completedDates: [],
      notes: [],
      goal: 31

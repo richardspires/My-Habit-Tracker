@@ -2,9 +2,9 @@
 .framed-card{
     border-style: solid;
     border-color: transparent;
-    border-width: 45px;
+    border-width: 40px;
     border-image-slice: 55px;
-    border-image-width: 45px;
+    border-image-width: 40px;
     border-image-repeat: round;
     background: #124136;
     color: #ea1fb7;
@@ -82,8 +82,15 @@
     flex-wrap: wrap;
 }
 
+.header p {
+    font-size: 25px;
+    padding-top: 20px;
+    padding-bottom: 0;
+    margin: 0;
+}
+
 .logo h1 {
-    font-size: 55px;
+    font-size: 75px;
     letter-spacing: 1.5px;
     color: #ea1fb7;
     margin-top: 10px;
@@ -94,7 +101,7 @@
     text-align: center;
     max-width: 700px;
     margin: 55px auto 40px;
-    font-size: 44px;
+    font-size: 55px;
     color: #fefcf5;
 }
 
@@ -221,6 +228,10 @@
     margin-left: 0;
 }
 
+.habit-form-card h2 {
+    color: #ea1fb7;
+}
+
 .habit-form-card{
     color: #ea1fb7;
     margin-top: 25px;
@@ -252,6 +263,10 @@
 
 .habit-name-goal {
     width: 50%;
+}
+
+#Top{
+    color: #fefcf5;
 }
 
 .goal-progress {
@@ -477,7 +492,7 @@
     letter-spacing: 1.5px;
 }
 
-@media (max-width: 850px) {
+@media (max-width: 1050px) {
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -485,6 +500,21 @@
     .habit-list {
         grid-template-columns: 1fr;
     }
+
+    .habit-category h3 {
+        float: none;
+        margin: 0;
+        font-size: 17px;
+        padding-left: 250px;
+    }
+
+    .habit-form-card input,
+    .habit-form-card select {
+        width: 100%;
+        margin: 0 0 55px;
+        padding-right: 0;
+    }
+
 }
 
 @media (max-width: 480px) {
@@ -553,6 +583,7 @@
         float: none;
         margin: 0;
         font-size: 17px;
+        padding-left: 100px;
     }
 
     .habit-category,
