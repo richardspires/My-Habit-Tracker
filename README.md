@@ -54,7 +54,7 @@ https://my-habit-tracker-sepia-two.vercel.app
 
  ### Step 2. Go into the project folder
 
-cd My-Habit-Tracker/my-habbit-tracker
+- cd My-Habit-Tracker/my-habbit-tracker
 
 cd means "change directory". The app is inside the my-habbit-tracker folder, so you must be in it before the next steps, or you'll get a package.json not found error.
 
