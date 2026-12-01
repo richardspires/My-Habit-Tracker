@@ -3,7 +3,7 @@ import FramedCard from "./FramedCard";
 function Header() {
     return (
         <FramedCard>
-        <header className="header">
+        <header className="header" id="Top">
             
             <div className="header-logo">
                 <div className="logo">
